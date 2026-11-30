@@ -1,0 +1,29 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Raj Silver: prepare USB phone",
+      "type": "process",
+      "command": "powershell.exe",
+      "args": [
+        "-NoProfile",
+        "-ExecutionPolicy",
+        "Bypass",
+        "-File",
+        "${workspaceFolder}\\run-android-usb.ps1",
+        "-PrepareOnly",
+        "-DeviceId",
+        "RZGL5296HKK",
+        "-AdbPath",
+        "${env:LOCALAPPDATA}\\Android\\Sdk\\platform-tools\\adb.exe",
+        "-PhpPath",
+        "F:\\laragon\\bin\\php\\php-8.3.36-Win32-vs16-x64\\php.exe",
+        "-MySqlPath",
+        "F:\\laragon\\bin\\mysql\\mysql-8.0.30-winx64\\bin\\mysqld.exe",
+        "-MySqlDefaultsFile",
+        "F:\\laragon\\bin\\mysql\\mysql-8.0.30-winx64\\my.ini"
+      ],
+      "problemMatcher": []
+    }
+  ]
+}

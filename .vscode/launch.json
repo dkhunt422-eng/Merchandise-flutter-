@@ -1,0 +1,16 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Raj Silver Industries — USB phone",
+      "type": "dart",
+      "request": "launch",
+      "program": "lib/main.dart",
+      "deviceId": "RZGL5296HKK",
+      "preLaunchTask": "Raj Silver: prepare USB phone",
+      "toolArgs": [
+        "--dart-define=API_BASE_URL=http://127.0.0.1:8000/api/v1"
+      ]
+    }
+  ]
+}
